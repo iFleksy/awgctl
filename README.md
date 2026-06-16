@@ -1,0 +1,2 @@
+# awgctl
+amenzia ctl
